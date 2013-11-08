@@ -1,6 +1,6 @@
 # 简要说明
 ### 数据库设计
-有语意的ID设计：
+****有语意的ID设计：
 由于mysql等数据库不支持类似Oracle的嵌套查询（connect by  prior），为了简化简化祖先节点的查找,特设计这类有语意的ID.
 涉及的table为：
 category, departments, modules
